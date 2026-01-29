@@ -1,0 +1,55 @@
+/* ==UserStyle==
+@name           Mercado (Pago) Lindo
+@namespace      https://userstyles.world/user/JustDownloadin
+@version        0.9.0
+@description    Mercado Pago, pero azul de nuevo.
+@author         Zana
+
+==/UserStyle== */
+
+@-moz-document domain("mercadopago.com.ar") {
+	body {
+		--andes-color-fill-brand: #009ee3;
+	}
+	.navigation__header .mp-logo-container > img {
+		content: url(data:image/png;base64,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);
+	}
+	/*main[role="main"], .mp-app-wrapper .main-content-container*/
+	.mp-app-wrapper .main-content-container, .mp-app-wrapper .mp-main {
+		background: #f5f5f5;
+		background: linear-gradient(0deg,#f5f5f5 65%, #009ee3 100%)
+	}
+	.navigation__header, .navigation__header .navigation__header__title, .navigation__user-menu__user-info__subtitle, .navigation__user-menu__user-info__title, .navigation__user-menu__user-info,
+	.pampa-header__info .andes-typography--color-primary, .nav-links .andes-button--transparent,
+	.andes-breadcrumb .andes-breadcrumb__link, .andes-breadcrumb .andes-breadcrumb__label,
+	.pampa-main__content > section.pampa-label-container span,
+	.ryc-page__header span, .amount .amount__title{
+		color: #fff;
+	}
+	.nav-links .andes-button--transparent {
+		transition: color .1s ease-out;
+	}
+	.navigation__user-menu__arrow path, .navigation__header__button path {
+		fill: #fff!important;
+	}
+	.andes-breadcrumb__chevron path {
+		stroke: #fff!important;
+	}
+	/*Otros arreglos*/
+	.page__content > .account-data {
+		padding: 10px 15px!important;
+	}
+	.page__content > section[class="account-data"]:nth-of-type(2) {
+		padding-bottom: 35px!important;
+	}
+	a {
+		transition: color .1s ease-out;
+	}
+	.ui-rowfeed-container {
+		transition: background .1s ease-out;
+	}
+	.navigation__sidebar:not(.navigation__sidebar--omni-channel).bottom-gradient:hover::after {
+		background: #009ee342;
+		background: linear-gradient(180deg,#f5f5f57a 65%, #009ee342 100%);
+	}
+}
